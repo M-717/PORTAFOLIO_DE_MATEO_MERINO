@@ -19,12 +19,14 @@ header {
 nav {
     background: #333333;
     padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 15px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-right: 15px;
 }
 
 /* EFECTO AL PASAR EL CURSOR */
@@ -87,4 +89,66 @@ footer {
 
 footer a {
     color: #3CCD8E;
+}
+
+/* IMAGENES Y LISTAS */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+aside figure {
+    margin: 15px 0 0;
+}
+
+aside figcaption {
+    font-size: 0.9em;
+}
+
+/* CONTENIDO DESPLEGABLE */
+
+details {
+    margin-bottom: 10px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTENIDO DESPLEGABLE */
+
+details {
+    background: #F1F1F1;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details[open] summary {
+    margin-bottom: 8px;
+}
+
+/* TABLAS */
+
+table {
+    width: 100%;
+    max-width: 500px;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th {
+    background: #333333;
+    color: white;
+}
+
+th, td {
+    border: solid 1px #828282;
+    padding: 8px;
 }
