@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <title>Mi primera página web</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio de estudiante</title>
 
     <link rel="stylesheet" href="CSS/style.css">
     <script src="JS/script.js" defer></script>
@@ -12,43 +14,174 @@
 
 <body>
 
+    <!-- ENCABEZADO -->
     <header>
-        <h1>Mi primera página hecha en HTML</h1>
-        <p>Bienvenidos a mi sitio web.</p>
+        <h1>Portafolio de estudiante</h1>
+        <p>
+            Bienvenidos a mi sitio web.
+            <br>
+            <small>Desarrollo de Software</small>
+        </p>
     </header>
 
-    <nav>
+    <!-- NAVEGACION -->
+    <nav aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
         <a href="#sobre-mi">Sobre mí</a>
+        <a href="#conocimientos">Conocimientos</a>
         <a href="#proyectos">Proyectos</a>
+        <a href="#formacion">Formación</a>
         <a href="#contacto">Contacto</a>
     </nav>
 
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
 
-        <article id="inicio">
+        <!-- INICIO -->
+        <section id="inicio">
+            <h2>Inicio</h2>
 
-            <section id="sobre-mi">
-                <h2>Sobre mí</h2>
-                <p>Mi presentación personal.</p>
-            </section>
+            <p>
+                Este es mi portafolio académico como estudiante de
+                <strong>Desarrollo de Software</strong>.
+            </p>
 
-            <section id="proyectos">
-                <h2>Mis proyectos</h2>
-                <p>Mis prácticas de programación.</p>
-            </section>
+            <p>
+                Actualmente me encuentro en proceso de aprendizaje
+                y desarrollo de mis habilidades de programación.
+            </p>
 
-        </article>
+            <p>
+                <mark>Portafolio en construcción.</mark>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+
+            <p>
+                Soy estudiante de Desarrollo de Software,
+                interesado en la programación, las bases de datos,
+                las redes y el desarrollo de aplicaciones.
+            </p>
+
+            <p>
+                Mi objetivo es fortalecer mis conocimientos
+                mediante la práctica y la creación de proyectos.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- CONOCIMIENTOS -->
+        <section id="conocimientos">
+            <h2>Conocimientos</h2>
+
+            <h3>Programación</h3>
+            <p>
+                Estoy aprendiendo <strong>Java</strong> y
+                los fundamentos de la programación orientada a objetos.
+            </p>
+
+            <h3>Desarrollo web</h3>
+            <p>
+                Estoy estudiando
+                <span class="tecnologia">HTML</span> y
+                <span class="tecnologia">CSS</span>.
+            </p>
+
+            <h3>Bases de datos</h3>
+            <p>
+                Estoy desarrollando conocimientos de
+                <strong>MySQL</strong>.
+            </p>
+
+            <h3>Redes y telecomunicaciones</h3>
+            <p>
+                Área de estudio relacionada con las redes
+                y la infraestructura tecnológica.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+            <h2>Mis proyectos</h2>
+
+            <article>
+                <h3>Proyecto 1: Portafolio web</h3>
+
+                <p>
+                    Desarrollo de un sitio web personal utilizando
+                    HTML y CSS.
+                </p>
+
+                <small>Estado: En desarrollo.</small>
+            </article>
+
+            <article>
+                <h3>Proyecto 2: Aplicaciones Java</h3>
+
+                <p>
+                    Ejercicios y prácticas de programación
+                    orientada a objetos.
+                </p>
+
+                <small>Estado: En desarrollo.</small>
+            </article>
+
+        </section>
+
+        <hr>
+
+        <!-- FORMACION -->
+        <section id="formacion">
+            <h2>Formación académica</h2>
+
+            <p>
+                Carrera:
+                <strong>Desarrollo de Software</strong>
+            </p>
+
+            <p>
+                Institución:
+                <strong>Instituto Cordillera</strong>
+            </p>
+
+            <p>
+                Actualmente en formación académica.
+            </p>
+        </section>
 
     </main>
 
+    <!-- INFORMACION COMPLEMENTARIA -->
     <aside>
         <h2>Información adicional</h2>
-        <p>Herramientas y tecnologías que estoy aprendiendo.</p>
+
+        <p>
+            Este espacio estará destinado a herramientas,
+            tecnologías y otros conocimientos complementarios.
+        </p>
     </aside>
 
+    <!-- PIE DE PAGINA -->
     <footer id="contacto">
-        <p>© 2026 Mi portafolio personal.</p>
+        <h2>Contacto</h2>
+
+        <address>
+            Información de contacto próximamente.
+        </address>
+
+        <p>
+            <small>
+                © 2026 - Portafolio académico.
+            </small>
+        </p>
     </footer>
 
 </body>
