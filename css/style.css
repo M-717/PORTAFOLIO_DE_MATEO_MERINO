@@ -1,12 +1,90 @@
-.programacion {
-    color: red;
+
+/* ESTILOS GENERALES */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
 }
 
-.baseDeDatos {
-    color: blue;
-}
+/* ENCABEZADO */
 
-.contenedor {
+header {
     background: #E8E4E4;
     text-align: center;
+    padding: 25px;
+}
+
+/* NAVEGACION */
+
+nav {
+    background: #333333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+nav a:hover {
+    color: #3CCD8E;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    padding: 20px;
+}
+
+section {
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* PROYECTOS */
+
+article {
+    background: #F1F1F1;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* TEXTO PERSONALIZADO */
+
+.tecnologia {
+    color: blue;
+    font-weight: bold;
+}
+
+/* ENLACES GENERALES */
+
+a {
+    color: #1769AA;
+}
+
+a:hover {
+    color: #3CCD8E;
+}
+
+/* INFORMACION COMPLEMENTARIA */
+
+aside {
+    background: #E8E4E4;
+    padding: 20px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #3CCD8E;
 }
