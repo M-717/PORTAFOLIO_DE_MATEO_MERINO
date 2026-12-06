@@ -7,8 +7,8 @@
 
     <title>Portafolio de estudiante</title>
 
-    <link rel="stylesheet" href="CSS/style.css">
-    <script src="JS/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -96,34 +96,73 @@
 
             <h2>Conocimientos</h2>
 
-            <h3>Programación</h3>
+            <p>Pulsa cada área para ver más detalle.</p>
 
-            <p>
-                Estoy aprendiendo <strong>Java</strong> y
-                los fundamentos de la programación orientada a objetos.
-            </p>
+            <details open>
+                <summary>Programación</summary>
+                <p>
+                    Estoy aprendiendo <strong>Java</strong> y
+                    los fundamentos de la programación orientada a objetos.
+                </p>
+            </details>
 
-            <h3>Desarrollo web</h3>
+            <details>
+                <summary>Desarrollo web</summary>
+                <p>
+                    Estoy estudiando
+                    <span class="tecnologia">HTML</span> y
+                    <span class="tecnologia">CSS</span>.
+                </p>
+            </details>
 
-            <p>
-                Estoy estudiando
-                <span class="tecnologia">HTML</span> y
-                <span class="tecnologia">CSS</span>.
-            </p>
+            <details>
+                <summary>Bases de datos</summary>
+                <p>
+                    Estoy desarrollando conocimientos de
+                    <strong>MySQL</strong>.
+                </p>
+            </details>
 
-            <h3>Bases de datos</h3>
+            <details>
+                <summary>Redes y telecomunicaciones</summary>
+                <p>
+                    Área de estudio relacionada con las redes
+                    y la infraestructura tecnológica.
+                </p>
+            </details>
 
-            <p>
-                Estoy desarrollando conocimientos de
-                <strong>MySQL</strong>.
-            </p>
+            <h3>Resumen</h3>
 
-            <h3>Redes y telecomunicaciones</h3>
-
-            <p>
-                Área de estudio relacionada con las redes
-                y la infraestructura tecnológica.
-            </p>
+            <table>
+                <tr>
+                    <th colspan="3">Áreas de conocimiento</th>
+                </tr>
+                <tr>
+                    <th>Área</th>
+                    <th>Tecnología</th>
+                    <th>Estado</th>
+                </tr>
+                <tr>
+                    <td>Programación</td>
+                    <td>Java</td>
+                    <td>Aprendiendo</td>
+                </tr>
+                <tr>
+                    <td>Desarrollo web</td>
+                    <td>HTML y CSS</td>
+                    <td>Aprendiendo</td>
+                </tr>
+                <tr>
+                    <td>Bases de datos</td>
+                    <td>MySQL</td>
+                    <td>Aprendiendo</td>
+                </tr>
+                <tr>
+                    <td>Redes y telecomunicaciones</td>
+                    <td>Infraestructura tecnológica</td>
+                    <td>En estudio</td>
+                </tr>
+            </table>
 
             <a href="#inicio">Volver al inicio</a>
 
@@ -151,7 +190,17 @@
                     <a href="https://github.com/M-717/PORTAFOLIO_DE_MATEO_MERINO.git"
                        target="_blank"
                        rel="noopener noreferrer">
-                        Ver perfil de GitHub
+                        <img src="img/github-icono.png"
+                             alt="Icono de GitHub: ir al proyecto"
+                             width="60">
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://github.com/M-717/PORTAFOLIO_DE_MATEO_MERINO.git"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ver repositorio en GitHub
                     </a>
                 </p>
 
@@ -167,6 +216,16 @@
                 </p>
 
                 <small>Estado: En desarrollo.</small>
+
+                <p>
+                    <a href="https://github.com/M-717"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <img src="img/github-icono.png"
+                             alt="Icono de GitHub: ir al proyecto"
+                             width="60">
+                    </a>
+                </p>
 
                 <p>
                     <a href="https://github.com/M-717"
@@ -212,12 +271,25 @@
     <!-- INFORMACION COMPLEMENTARIA -->
     <aside>
 
-        <h2>Información adicional</h2>
+        <h2>Herramientas y tecnologías</h2>
 
-        <p>
-            Este espacio estará destinado a herramientas,
-            tecnologías y otros conocimientos complementarios.
-        </p>
+        <ul>
+            <li>Java</li>
+            <li>HTML y CSS</li>
+            <li>MySQL</li>
+            <li>Git y GitHub</li>
+        </ul>
+
+        <figure>
+            <a href="https://github.com/M-717"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="img/github-logo.png"
+                     alt="Logotipo de GitHub"
+                     width="200">
+            </a>
+            <figcaption>Mis proyectos están en GitHub.</figcaption>
+        </figure>
 
     </aside>
 
