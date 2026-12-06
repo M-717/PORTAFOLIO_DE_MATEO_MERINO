@@ -6,6 +6,31 @@ body {
     font-family: Arial, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+main,
+section,
+footer {
+    scroll-margin-top: 20px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -100px;
+    z-index: 100;
+    background: white;
+    color: #111111;
+    padding: 10px 14px;
+    border: 2px solid #111111;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
 /* ENCABEZADO */
 
 header {
@@ -27,12 +52,20 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
+    padding: 4px 2px;
+    touch-action: manipulation;
 }
 
 /* EFECTO AL PASAR EL CURSOR */
 
 nav a:hover {
     color: #3CCD8E;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #1759b8;
+    outline-offset: 3px;
 }
 
 /* CONTENIDO PRINCIPAL */
@@ -98,6 +131,17 @@ img {
     height: auto;
 }
 
+article a img {
+    width: 60px;
+    height: 60px;
+    display: block;
+}
+
+aside figure a img {
+    width: 200px;
+    height: auto;
+}
+
 aside figure {
     margin: 15px 0 0;
 }
@@ -138,9 +182,20 @@ details[open] summary {
 
 table {
     width: 100%;
-    max-width: 500px;
+    max-width: 650px;
     border-collapse: collapse;
     margin-bottom: 15px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    padding: 8px;
 }
 
 th {
@@ -151,4 +206,26 @@ th {
 th, td {
     border: solid 1px #828282;
     padding: 8px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section,
+    article,
+    aside {
+        padding: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
