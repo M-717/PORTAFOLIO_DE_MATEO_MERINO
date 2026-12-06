@@ -1,0 +1,6 @@
+public static class Styles
+{
+    public const string Css = @"body {
+    font-family: Arial, sans-serif;
+}";
+}
