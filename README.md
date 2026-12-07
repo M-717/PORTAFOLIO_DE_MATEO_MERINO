@@ -1,16 +1,11 @@
 # Portafolio de Mateo Merino
 
-Portafolio académico del Trabajo Autónomo, hecho con HTML y CSS como estudiante de Desarrollo de Software (ITSCO).
-
-Se va ampliando conforme avanza el curso de HTML y CSS de Azul School.
+Portafolio del Trabajo Autónomo (HTML, CSS y JavaScript) — Desarrollo de Software, ITSCO.
 
 ## Estructura
-
-- `index.html`: página principal.
-- `css/style.css`: estilos.
-- `js/script.js`: JavaScript (por ahora solo un mensaje en consola).
-- `img/`: imágenes.
+- `index.html`: página principal (nueva interfaz oscura, con demo explorable del proyecto Netflix).
+- `css/style.css`, `js/script.js`, `img/`.
+- `proyectos/netflix/`: landing page de Netflix del curso de Azul School (ahora adaptable).
 
 ## Cómo verlo
-
-Descarga o clona el repositorio y abre `index.html` en el navegador.
+Abre `index.html` en el navegador. La demo de Netflix se carga desde `proyectos/netflix/`.
