@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Control de inventario · demo</title>
+<style>
+:root{--bg:#252525;--cr:#E8E8C6;--gr:#474744;--rd:#e0735f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--cr);font:15px/1.5 ui-monospace,Consolas,monospace;padding:20px}
+h1{font-size:1.2rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.k,.panel{border:1px solid var(--gr);border-radius:12px;padding:12px}
+.k b{display:block;font-size:1.6rem}.k span{color:#a9a98f;font-size:.8rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+input,select,button{background:#1d1d1c;color:var(--cr);border:1px solid var(--gr);border-radius:8px;padding:8px 10px;font:inherit}
+button{background:var(--cr);color:#252525;font-weight:700;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--gr)}
+th{cursor:pointer;color:#a9a98f;font-size:.78rem;text-transform:uppercase}
+.bajo td:nth-child(4){color:var(--rd);font-weight:700}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:.82rem}
+.bar i{display:block;height:10px;background:var(--cr);border-radius:2px}
+.wrap{overflow-x:auto}.g{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+@media(max-width:700px){.g{grid-template-columns:1fr}}
+</style></head><body>
+<h1>▣ Control de inventario <small style="font-weight:400;color:#a9a98f">· datos de ejemplo</small></h1>
+<div class="kpis"><div class="k"><b id="k1">0</b><span>Productos</span></div><div class="k"><b id="k2">0</b><span>Unidades</span></div><div class="k"><b id="k3">0</b><span>Stock bajo</span></div><div class="k"><b id="k4">$0</b><span>Valor total</span></div></div>
+<div class="g"><div class="panel">
+<div class="tools"><input id="q" placeholder="Buscar producto…" aria-label="Buscar"><select id="c" aria-label="Categoría"><option value="">Todas</option></select></div>
+<div class="wrap"><table><thead><tr><th data-k="n">Producto</th><th data-k="c">Categoría</th><th data-k="p">Precio</th><th data-k="s">Stock</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+<div><div class="panel" style="margin-bottom:12px"><b>Unidades por categoría</b><div id="ch"></div></div>
+<form class="panel" id="f"><b>Agregar producto</b><div class="tools" style="margin-top:8px"><input id="fn" placeholder="Nombre" required><input id="fc" placeholder="Categoría" required><input id="fp" type="number" min="0" step="0.01" placeholder="Precio" required><input id="fs" type="number" min="0" placeholder="Stock" required><button>Agregar</button></div></form></div></div>
+<script>
+var D=[["Laptop 14\"","Equipos",620,8],["Monitor 24\"","Equipos",140,15],["Teclado mecánico","Periféricos",45,32],["Mouse inalámbrico","Periféricos",18,4],["Switch 8 puertos","Redes",32,12],["Router Wi-Fi 6","Redes",75,3],["Cable UTP Cat6","Redes",0.9,240],["Disco SSD 512GB","Almacenamiento",52,22],["Memoria USB 64GB","Almacenamiento",9,5],["Impresora láser","Equipos",190,6]].map(function(r){return{n:r[0],c:r[1],p:r[2],s:r[3]}});
+var key="n",dir=1,$=function(i){return document.getElementById(i)};
+function R(){var q=$("q").value.toLowerCase(),c=$("c").value;
+var L=D.filter(function(x){return x.n.toLowerCase().indexOf(q)>-1&&(!c||x.c==c)}).sort(function(a,b){return(a[key]>b[key]?1:-1)*dir});
+$("tb").innerHTML=L.map(function(x){return'<tr class="'+(x.s<=5?"bajo":"")+'"><td>'+x.n+"</td><td>"+x.c+"</td><td>$"+x.p.toFixed(2)+"</td><td>"+x.s+"</td></tr>"}).join("");
+$("k1").textContent=D.length;$("k2").textContent=D.reduce(function(a,x){return a+x.s},0);$("k3").textContent=D.filter(function(x){return x.s<=5}).length;$("k4").textContent="$"+D.reduce(function(a,x){return a+x.p*x.s},0).toLocaleString("es",{maximumFractionDigits:0});
+var cs={};D.forEach(function(x){cs[x.c]=(cs[x.c]||0)+x.s});var m=Math.max.apply(null,Object.values(cs));
+$("ch").innerHTML=Object.keys(cs).map(function(k){return'<div class="bar"><span style="width:110px">'+k+'</span><i style="width:'+cs[k]/m*100+'px"></i>'+cs[k]+"</div>"}).join("");
+var o=$("c").value;$("c").innerHTML='<option value="">Todas</option>'+Object.keys(cs).map(function(k){return"<option>"+k+"</option>"}).join("");$("c").value=o}
+$("q").oninput=$("c").onchange=R;
+document.querySelectorAll("th").forEach(function(t){t.onclick=function(){dir=key==t.dataset.k?-dir:1;key=t.dataset.k;R()}});
+$("f").onsubmit=function(e){e.preventDefault();D.push({n:$("fn").value,c:$("fc").value,p:+$("fp").value,s:+$("fs").value});e.target.reset();R()};R();
+</script></body></html>

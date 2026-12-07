@@ -1,151 +1,44 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portafolio de Mateo Merino, estudiante de Desarrollo de Software en ITSCO: proyectos web con HTML y CSS.">
-<title>Mateo Merino · Desarrollo de Software</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
-</head>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mateo Merino · Desarrollo de Software. Archivo de proyectos web.">
+<title>Mateo Merino · Archivo de proyectos</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
 <body>
-<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="marco">
+<header>
+<nav aria-label="Principal"><a class="logo" href="#inicio" aria-label="Inicio"><svg viewBox="0 0 7 5" width="28" height="20" shape-rendering="crispEdges" fill="currentColor"><path d="M0 0h1v5H0zM1 1h1v1H1zM2 2h1v1H2zM3 1h1v1H3zM4 0h1v5H4z"/><path d="M5 0h2v1H5zM6 1h1v4H6z" opacity=".45"/></svg></a>
+<a href="#proyectos">proyectos</a><a href="#stack">stack</a><a href="#formacion">formación</a><a href="#contacto">contacto</a></nav>
+<div class="bill" id="inicio">
+<div class="bill-t"><p class="tag">Archivo de proyectos · 2026</p>
+<h1>Mateo<br>Merino</h1>
+<p class="sub">Desarrollo de Software. Construyo interfaces web y las documento: cada proyecto del archivo se abre y se prueba aquí mismo.</p>
+<div class="btns"><button class="b1" data-abrir="inventario">▶ Ver proyecto destacado</button><a class="b2" href="#proyectos">Ir al archivo</a></div></div>
+<div class="bill-v" aria-hidden="true"><div class="mini"><iframe src="proyectos/inventario/index.html" tabindex="-1" title="" loading="lazy"></iframe></div><span>Ahora en pantalla · Control de inventario</span></div>
+</div></header>
 
-<header id="inicio">
-  <nav aria-label="Navegación principal">
-    <a class="marca" href="#inicio">MM<span>.</span></a>
-    <div class="enlaces">
-      <a href="#sobre-mi">Sobre mí</a><a href="#netflix">Netflix</a><a href="#proyectos">Proyectos</a>
-      <a href="#conocimientos">Conocimientos</a><a href="#formacion">Formación</a><a class="btn-nav" href="#contacto">Contacto</a>
-    </div>
-  </nav>
-  <div class="hero">
-    <p class="etiqueta"><span class="punto"></span> Disponible para prácticas y proyectos</p>
-    <h1>Hola, soy <em>Mateo Merino</em>.<br>Construyo cosas para la web.</h1>
-    <p class="lead">Estudiante de Desarrollo de Software. Aprendo haciendo: cada módulo del curso se convierte en un proyecto real que puedes abrir y explorar.</p>
-    <div class="acciones">
-      <a class="btn" href="#netflix">Explorar el proyecto Netflix →</a>
-      <a class="btn sec" href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-  </div>
-</header>
+<main id="main">
+<section id="proyectos"><h2>Proyectos <small>desliza →</small></h2>
+<div class="fila" id="fila"></div></section>
 
-<main id="contenido-principal">
+<section id="stack"><h2>Stack</h2>
+<ul class="chips" translate="no"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Java</li><li>MySQL</li><li>SQL Server</li><li>Git</li><li>GitHub</li></ul></section>
 
-<section id="sobre-mi" class="bloque">
-  <h2>Sobre mí</h2>
-  <div class="dos-col">
-    <div>
-      <p>Soy estudiante de <strong>Desarrollo de Software</strong> interesado en programación, bases de datos, redes y desarrollo de aplicaciones.</p>
-      <p>Mi objetivo es afianzar lo que aprendo con práctica: replicar sitios reales, romperlos, arreglarlos y publicarlos.</p>
-    </div>
-    <ul class="cifras">
-      <li><b>3</b> módulos web completados</li>
-      <li><b>2</b> proyectos del curso</li>
-      <li><b>1</b> certificado HTML y CSS</li>
-    </ul>
-  </div>
-</section>
-
-<section id="netflix" class="bloque destacado" aria-labelledby="t-netflix">
-  <p class="etiqueta">Proyecto destacado · Curso Azul School</p>
-  <h2 id="t-netflix">Landing page de Netflix</h2>
-  <p>Réplica de la página de inicio de Netflix México hecha solo con HTML y CSS. <strong>Pruébala aquí mismo</strong>: cambia el tamaño de pantalla y recórrela.</p>
-
-  <div class="visor">
-    <div class="barra">
-      <span class="luces"><i></i><i></i><i></i></span>
-      <div class="dispositivos" role="group" aria-label="Tamaño de pantalla">
-        <button type="button" data-w="100%" class="on">Escritorio</button>
-        <button type="button" data-w="768px">Tableta</button>
-        <button type="button" data-w="390px">Celular</button>
-      </div>
-      <a href="proyectos/netflix/index.html" target="_blank" rel="noopener noreferrer">Abrir ↗</a>
-    </div>
-    <div class="pantalla"><iframe id="demo" src="proyectos/netflix/index.html" title="Demo del proyecto Netflix" loading="lazy"></iframe></div>
-  </div>
-
-  <div class="explora">
-    <details open><summary>Qué construí</summary>
-      <p>Portada con imagen de fondo y degradado, formulario de correo, tres bloques alternados (TV, descargas, dispositivos) y un acordeón de preguntas frecuentes que se despliega con <code>:hover</code> y <code>max-height</code>.</p></details>
-    <details><summary>Técnicas que practiqué</summary>
-      <div class="chips"><span>Flexbox</span><span>Float + clear</span><span>position: absolute</span><span>z-index</span><span>linear-gradient</span><span>transition</span><span>Video HTML5</span><span>Media queries</span></div></details>
-    <details><summary>Qué mejoré después</summary>
-      <p>Añadí viewport y reglas adaptables: el original usaba anchos fijos de 1100&nbsp;px y no se veía bien en celular. En pantallas pequeñas se ocultan los videos superpuestos, cuya posición dependía de valores fijos.</p></details>
-    <details><summary>Siguiente paso para explorar</summary>
-      <p>Convertir las preguntas en <code>&lt;details&gt;</code> (accesibles con teclado), validar el correo con JavaScript y añadir selector de idioma.</p></details>
-    <p class="nota"><small>Proyecto educativo sin fines comerciales. Netflix es marca de sus respectivos dueños.</small></p>
-  </div>
-</section>
-
-<section id="proyectos" class="bloque">
-  <h2>Más proyectos</h2>
-  <div class="tarjetas">
-    <article>
-      <small class="estado">En desarrollo</small>
-      <h3>Este portafolio</h3>
-      <p>Sitio personal con HTML, CSS y JavaScript. Versionado con Git y publicado desde GitHub.</p>
-      <a href="https://github.com/M-717/PORTAFOLIO_DE_MATEO_MERINO" target="_blank" rel="noopener noreferrer"><img src="img/github-icono.png" alt="" width="22"> Ver repositorio</a>
-    </article>
-    <article>
-      <small class="estado">Terminado</small>
-      <h3>Proyecto final: página de noticias</h3>
-      <p>Diseño de artículo con barra lateral, navegación y pie de página, adaptable a tableta y celular con media queries.</p>
-      <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer"><img src="img/github-icono.png" alt="" width="22"> Ver en GitHub</a>
-    </article>
-    <article>
-      <small class="estado">En desarrollo</small>
-      <h3>Aplicaciones Java</h3>
-      <p>Ejercicios de programación orientada a objetos: clases, herencia y encapsulamiento.</p>
-      <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer"><img src="img/github-icono.png" alt="" width="22"> Ver en GitHub</a>
-    </article>
-  </div>
-</section>
-
-<section id="conocimientos" class="bloque">
-  <h2>Conocimientos</h2>
-  <div class="niveles">
-    <div><span>HTML y CSS</span><meter min="0" max="100" value="70" aria-label="Nivel aproximado">70</meter></div>
-    <div><span>Java (POO)</span><meter min="0" max="100" value="45" aria-label="Nivel aproximado">45</meter></div>
-    <div><span>MySQL</span><meter min="0" max="100" value="40" aria-label="Nivel aproximado">40</meter></div>
-    <div><span>Git y GitHub</span><meter min="0" max="100" value="50" aria-label="Nivel aproximado">50</meter></div>
-  </div>
-  <table>
-    <caption>Resumen de áreas</caption>
-    <tr><th scope="col">Área</th><th scope="col">Tecnología</th><th scope="col">Estado</th></tr>
-    <tr><td>Programación</td><td>Java</td><td>Aprendiendo</td></tr>
-    <tr><td>Desarrollo web</td><td>HTML y CSS</td><td>Aprendiendo</td></tr>
-    <tr><td>Bases de datos</td><td>MySQL</td><td>Aprendiendo</td></tr>
-    <tr><td>Redes</td><td>Infraestructura</td><td>En estudio</td></tr>
-  </table>
-</section>
-
-<section id="formacion" class="bloque">
-  <h2>Formación</h2>
-  <ol class="linea">
-    <li><b>Desarrollo de Software</b><span>Instituto Tecnológico Superior Cordillera (ITSCO) · En curso</span></li>
-    <li><b>Curso profesional de HTML y CSS</b><span>Azul School · Certificado emitido el 06/12/2026</span></li>
-  </ol>
-</section>
+<section id="formacion"><h2>Formación</h2>
+<div class="dos"><article><small>En curso</small><h3>Desarrollo de Software</h3><p>Instituto Tecnológico Superior Cordillera (ITSCO)</p></article>
+<article><small>06/12/2026</small><h3>HTML y CSS profesional</h3><p>Certificado · Azul School</p></article></div></section>
 </main>
 
-<aside class="herr" aria-label="Herramientas">
-  <ul translate="no"><li>Java</li><li>HTML</li><li>CSS</li><li>MySQL</li><li>Git</li><li>GitHub</li></ul>
-</aside>
+<footer id="contacto"><h2>Contacto</h2>
+<form name="contacto" method="post" action="mailto:mateomora1164@outlook.com" enctype="text/plain">
+<label for="n">Nombre</label><input id="n" name="nombre" autocomplete="name" required>
+<label for="e">Correo</label><input id="e" name="correo" type="email" autocomplete="email" required>
+<label for="m">Mensaje</label><textarea id="m" name="mensaje" rows="3" required></textarea>
+<button class="b1" type="submit">Enviar</button></form>
+<p class="pie">© 2026 Mateo Merino · <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">GitHub</a></p></footer>
+</div>
 
-<footer id="contacto">
-  <h2>Hablemos</h2>
-  <p>Escríbeme y respondo pronto.</p>
-  <form name="contacto" method="post" action="mailto:mateomora1164@outlook.com" enctype="text/plain">
-    <label for="nombre">Nombre</label>
-    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-    <label for="correo">Correo electrónico</label>
-    <input type="email" id="correo" name="correo" autocomplete="email" required>
-    <label for="mensaje">Mensaje</label>
-    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
-    <button type="submit">Enviar mensaje</button>
-  </form>
-  <p><small>© 2026 Mateo Merino · <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="#inicio">Volver arriba ↑</a></small></p>
-</footer>
-</body>
-</html>
+<dialog id="dlg" aria-labelledby="dt"><button class="x" id="cerrar" aria-label="Cerrar">✕</button>
+<div id="dv"></div><div class="dc"><p class="tag" id="dk"></p><h3 id="dt"></h3><p id="dd"></p><ul class="chips" id="dg"></ul><div class="btns" id="da"></div></div></dialog>
+</body></html>

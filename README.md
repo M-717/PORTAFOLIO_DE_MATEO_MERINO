@@ -1,11 +1,4 @@
-# Portafolio de Mateo Merino
-
-Portafolio del Trabajo Autónomo (HTML, CSS y JavaScript) — Desarrollo de Software, ITSCO.
-
-## Estructura
-- `index.html`: página principal (nueva interfaz oscura, con demo explorable del proyecto Netflix).
-- `css/style.css`, `js/script.js`, `img/`.
-- `proyectos/netflix/`: landing page de Netflix del curso de Azul School (ahora adaptable).
-
-## Cómo verlo
-Abre `index.html` en el navegador. La demo de Netflix se carga desde `proyectos/netflix/`.
+# Portafolio de Mateo Merino — Archivo de proyectos
+- `index.html`, `css/style.css`, `js/script.js`: interfaz nueva (carbón #252525, crema #E8E8C6, gris #474744).
+- `proyectos/inventario/`: demo de control de inventario en JavaScript (datos de ejemplo).
+Abre `index.html` en el navegador.
