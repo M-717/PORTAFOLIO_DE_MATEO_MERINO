@@ -11,80 +11,143 @@
     <script src="js/script.js" defer></script>
 </head>
 
-<body>
+<body class="portada">
+    <div class="paper-shell">
+        <header class="hero" id="inicio">
+            <div class="hero-brand">
+                <a class="brand" href="index.html" aria-label="Inicio">
+                    <span>MM</span><b>PORTFOLIO</b>
+                </a>
+                <div class="edition">CREATIVE<br>DEVELOPER · 2026</div>
+            </div>
 
-    <!-- ENCABEZADO -->
-    <header id="inicio">
+            <nav aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="sobre-mi.html">Sobre mí</a>
+                <a href="conocimientos.html">Skills</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="formacion.html">Formación</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
 
-        <h1>Portafolio de estudiante</h1>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="chapter">01 / 04 <span></span></div>
+                    <h1>Ideas en <b>código</b></h1>
+                    <p>ESTUDIANTE DE DESARROLLO DE SOFTWARE</p>
+                    <a class="button-primary" href="proyectos.html">Explorar trabajos</a>
+                </div>
 
-        <p>
-            Bienvenidos a mi sitio web.
-            <br>
-            <small>Desarrollo de Software</small>
-        </p>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="red-disc"></div>
+                    <div class="code-monogram">M<span>7</span></div>
+                    <div class="crosshair crosshair-one">+</div>
+                    <div class="crosshair crosshair-two">+</div>
+                    <div class="handwrite">build &amp;<br>create</div>
+                </div>
 
-    </header>
-    <nav aria-label="Navegación principal">
-        <a href="index.html" aria-current="page">Inicio</a>
-        <a href="sobre-mi.html">Sobre mí</a>
-        <a href="conocimientos.html">Conocimientos</a>
-        <a href="proyectos.html">Proyectos</a>
-        <a href="formacion.html">Formación</a>
-        <a href="contacto.html">Contacto</a>
-    </nav>
+                <div class="hero-aside">
+                    <span>DESARROLLO WEB<br>JAVA · MYSQL · GIT</span>
+                </div>
+            </div>
+        </header>
 
-    <div id="contenedor">
-        <main>
-            <!-- INICIO -->
-            <section>
+        <main class="home-main">
+            <section class="intro-section" id="sobre">
+                <div class="section-number">02 <span></span></div>
+                <div class="intro-copy">
+                    <h2>Más que una interfaz</h2>
+                    <p>Soy Mateo Merino, estudiante de Desarrollo de Software. Transformo conceptos en experiencias web claras, útiles y visualmente cuidadas.</p>
+                    <a class="text-link" href="sobre-mi.html">Conoce mi perfil <b>→</b></a>
+                </div>
+                <div class="intro-visual">
+                    <div class="window-frame">
+                        <span class="window-dot"></span>
+                        <code>&lt;building /&gt;<br>for the web.</code>
+                    </div>
+                </div>
+                <aside class="services">
+                    <h2>Herramientas y tecnologías</h2>
+                    <ul>
+                        <li>Java</li>
+                        <li>HTML y CSS</li>
+                        <li>Bases de datos</li>
+                        <li>Git y GitHub</li>
+                    </ul>
+                    <figure class="github-card">
+                        <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">
+                            <img src="img/github-logo.png" alt="Logotipo de GitHub" width="200">
+                        </a>
+                        <figcaption>Mis proyectos están en GitHub.</figcaption>
+                    </figure>
+                </aside>
+            </section>
 
-                <h2>Presentación</h2>
+            <section class="projects-section" id="proyectos">
+                <div class="projects-heading">
+                    <div class="section-number">03 <span></span></div>
+                    <h2>Proyectos seleccionados</h2>
+                    <a class="text-link" href="proyectos.html">Todos los proyectos <b>→</b></a>
+                </div>
 
-                <p>
-                    Este es mi portafolio académico como estudiante de
-                    <strong>Desarrollo de Software</strong>.
-                </p>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <a href="proyectos/designlab/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="img/designlab.jpg" alt="Vista del proyecto DesignLab" width="640" height="400">
+                        </a>
+                        <div class="project-meta">
+                            <p><small>001</small><br><strong>DesignLab</strong><br>Catálogo creativo</p>
+                            <a href="proyectos/designlab/index.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir DesignLab">↗</a>
+                        </div>
+                    </article>
 
-                <p>
-                    Actualmente me encuentro en proceso de aprendizaje
-                    y desarrollo de mis habilidades de programación.
-                </p>
+                    <article class="project-card">
+                        <a href="proyectos/otakuverse/index.html" target="_blank" rel="noopener noreferrer">
+                            <img src="img/otakuverse.jpg" alt="Vista del proyecto OTAKUVERSE" width="640" height="400">
+                        </a>
+                        <div class="project-meta">
+                            <p><small>002</small><br><strong>OTAKUVERSE</strong><br>Catálogo con APIs</p>
+                            <a href="proyectos/otakuverse/index.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir OTAKUVERSE">↗</a>
+                        </div>
+                    </article>
 
-                <p>
-                    <mark>Portafolio en construcción.</mark>
-                </p>
+                    <article class="project-card project-card-text">
+                        <a class="github-visual" href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">
+                            <span>GITHUB</span>
+                            <b>M–717</b>
+                        </a>
+                        <div class="project-meta">
+                            <p><small>003</small><br><strong>Portafolio</strong><br>HTML · CSS · JavaScript</p>
+                            <a href="https://github.com/M-717/PORTAFOLIO_DE_MATEO_MERINO.git" target="_blank" rel="noopener noreferrer" aria-label="Abrir repositorio del portafolio">↗</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
 
+            <section class="cta-section">
+                <div class="cta-copy">
+                    <h2>Construyamos<br>algo juntos</h2>
+                    <p>¿TIENES UNA IDEA? CONVERSEMOS.</p>
+                    <a class="button-dark" href="contacto.html">Contactarme <span>→</span></a>
+                </div>
+                <div class="cta-art" aria-hidden="true">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orb"></div>
+                </div>
+                <div class="coordinates">0.3528° S<br>78.4950° W</div>
             </section>
         </main>
-        <!-- INFORMACION COMPLEMENTARIA -->
-        <aside>
 
-            <h2>Herramientas y tecnologías</h2>
-
-            <ul translate="no">
-                <li>Java</li>
-                <li>HTML y CSS</li>
-                <li>MySQL</li>
-                <li>Git y GitHub</li>
-            </ul>
-
-            <figure>
-                <a href="https://github.com/M-717"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    <img src="img/github-logo.png"
-                         alt="Logotipo de GitHub"
-                         width="200">
-                </a>
-                <figcaption>Mis proyectos están en GitHub.</figcaption>
-            </figure>
-
-        </aside>
+        <footer class="footer-bar">
+            <a class="brand" href="index.html"><span>MM</span><b>PORTFOLIO</b></a>
+            <div class="footer-links">
+                <a href="sobre-mi.html">Perfil</a>
+                <a href="proyectos.html">Trabajo</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <p>© 2026 · Mateo Merino</p>
+        </footer>
     </div>
-
-    <footer class="mini">
-        <p>© 2026 · Portafolio académico de Mateo Merino.</p>
-    </footer>
 </body>
 </html>
