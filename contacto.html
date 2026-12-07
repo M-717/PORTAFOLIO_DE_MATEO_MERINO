@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto · Portafolio de estudiante</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="interno" id="inicio">
+        <h1>Portafolio de estudiante</h1>
+    </header>
+    <nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="conocimientos.html">Conocimientos</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="formacion.html">Formación</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+
+    <div id="contenedor">
+        <main>
+
+        </main>
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <footer id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            Puedes encontrar mis proyectos y actividades
+            académicas en GitHub.
+        </p>
+
+        <p>
+            <a href="https://github.com/M-717"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visitar mi GitHub
+            </a>
+        </p>
+
+        <p>
+            <a href="mailto:mateomora1164@outlook.com">
+                Enviar correo electrónico
+            </a>
+        </p>
+
+        <h3>Escríbeme</h3>
+
+        <form name="contacto"
+              method="post"
+              action="mailto:mateomora1164@outlook.com"
+              enctype="text/plain">
+
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="Email">
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+
+        <p>
+            <small>
+                © 2026 - Portafolio académico.
+            </small>
+        </p>
+
+        <a href="index.html">Volver al inicio</a>
+
+    </footer>
+</body>
+</html>

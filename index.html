@@ -1,44 +1,90 @@
 <!DOCTYPE html>
-<html lang="es"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mateo Merino · Desarrollo de Software. Archivo de proyectos web.">
-<title>Mateo Merino · Archivo de proyectos</title>
-<link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio · Portafolio de estudiante</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
-<div class="marco">
-<header>
-<nav aria-label="Principal"><a class="logo" href="#inicio" aria-label="Inicio"><svg viewBox="0 0 7 5" width="28" height="20" shape-rendering="crispEdges" fill="currentColor"><path d="M0 0h1v5H0zM1 1h1v1H1zM2 2h1v1H2zM3 1h1v1H3zM4 0h1v5H4z"/><path d="M5 0h2v1H5zM6 1h1v4H6z" opacity=".45"/></svg></a>
-<a href="#proyectos">proyectos</a><a href="#stack">stack</a><a href="#formacion">formación</a><a href="#contacto">contacto</a></nav>
-<div class="bill" id="inicio">
-<div class="bill-t"><p class="tag">Archivo de proyectos · 2026</p>
-<h1>Mateo<br>Merino</h1>
-<p class="sub">Desarrollo de Software. Construyo interfaces web y las documento: cada proyecto del archivo se abre y se prueba aquí mismo.</p>
-<div class="btns"><button class="b1" data-abrir="inventario">▶ Ver proyecto destacado</button><a class="b2" href="#proyectos">Ir al archivo</a></div></div>
-<div class="bill-v" aria-hidden="true"><div class="mini"><iframe src="proyectos/inventario/index.html" tabindex="-1" title="" loading="lazy"></iframe></div><span>Ahora en pantalla · Control de inventario</span></div>
-</div></header>
 
-<main id="main">
-<section id="proyectos"><h2>Proyectos <small>desliza →</small></h2>
-<div class="fila" id="fila"></div></section>
+    <!-- ENCABEZADO -->
+    <header id="inicio">
 
-<section id="stack"><h2>Stack</h2>
-<ul class="chips" translate="no"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Java</li><li>MySQL</li><li>SQL Server</li><li>Git</li><li>GitHub</li></ul></section>
+        <h1>Portafolio de estudiante</h1>
 
-<section id="formacion"><h2>Formación</h2>
-<div class="dos"><article><small>En curso</small><h3>Desarrollo de Software</h3><p>Instituto Tecnológico Superior Cordillera (ITSCO)</p></article>
-<article><small>06/12/2026</small><h3>HTML y CSS profesional</h3><p>Certificado · Azul School</p></article></div></section>
-</main>
+        <p>
+            Bienvenidos a mi sitio web.
+            <br>
+            <small>Desarrollo de Software</small>
+        </p>
 
-<footer id="contacto"><h2>Contacto</h2>
-<form name="contacto" method="post" action="mailto:mateomora1164@outlook.com" enctype="text/plain">
-<label for="n">Nombre</label><input id="n" name="nombre" autocomplete="name" required>
-<label for="e">Correo</label><input id="e" name="correo" type="email" autocomplete="email" required>
-<label for="m">Mensaje</label><textarea id="m" name="mensaje" rows="3" required></textarea>
-<button class="b1" type="submit">Enviar</button></form>
-<p class="pie">© 2026 Mateo Merino · <a href="https://github.com/M-717" target="_blank" rel="noopener noreferrer">GitHub</a></p></footer>
-</div>
+    </header>
+    <nav aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="conocimientos.html">Conocimientos</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="formacion.html">Formación</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
 
-<dialog id="dlg" aria-labelledby="dt"><button class="x" id="cerrar" aria-label="Cerrar">✕</button>
-<div id="dv"></div><div class="dc"><p class="tag" id="dk"></p><h3 id="dt"></h3><p id="dd"></p><ul class="chips" id="dg"></ul><div class="btns" id="da"></div></div></dialog>
-</body></html>
+    <div id="contenedor">
+        <main>
+            <!-- INICIO -->
+            <section>
+
+                <h2>Presentación</h2>
+
+                <p>
+                    Este es mi portafolio académico como estudiante de
+                    <strong>Desarrollo de Software</strong>.
+                </p>
+
+                <p>
+                    Actualmente me encuentro en proceso de aprendizaje
+                    y desarrollo de mis habilidades de programación.
+                </p>
+
+                <p>
+                    <mark>Portafolio en construcción.</mark>
+                </p>
+
+            </section>
+        </main>
+        <!-- INFORMACION COMPLEMENTARIA -->
+        <aside>
+
+            <h2>Herramientas y tecnologías</h2>
+
+            <ul translate="no">
+                <li>Java</li>
+                <li>HTML y CSS</li>
+                <li>MySQL</li>
+                <li>Git y GitHub</li>
+            </ul>
+
+            <figure>
+                <a href="https://github.com/M-717"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <img src="img/github-logo.png"
+                         alt="Logotipo de GitHub"
+                         width="200">
+                </a>
+                <figcaption>Mis proyectos están en GitHub.</figcaption>
+            </figure>
+
+        </aside>
+    </div>
+
+    <footer class="mini">
+        <p>© 2026 · Portafolio académico de Mateo Merino.</p>
+    </footer>
+</body>
+</html>

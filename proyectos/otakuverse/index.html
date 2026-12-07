@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explora anime, manga, manhwa y novelas ligeras. Descubre estrenos, episodios, capítulos y dónde ver o leer legalmente." />
+  <meta name="theme-color" content="#0b0c12" />
+  <title>OTAKUVERSE — Tu universo de anime y manga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="OTAKUVERSE inicio">
+      <span class="brand-mark">O</span><span>OTAKU<span class="brand-accent">VERSE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <button class="nav-link active" data-view="inicio">Inicio</button>
+      <button class="nav-link" data-view="anime">Anime</button>
+      <button class="nav-link" data-view="manga">Manga</button>
+      <button class="nav-link" data-view="manhwa">Manhwa</button>
+      <button class="nav-link" data-view="novelas">Novela ligera</button>
+      <button class="nav-link" data-view="estrenos">Estrenos</button>
+      <button class="nav-link" data-view="donde">Dónde ver / leer</button>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="favoritesShortcut" title="Mis favoritos" aria-label="Mis favoritos">♡</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-strip">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="globalSearch" type="search" placeholder="Busca una serie, personaje, manga o novela..." autocomplete="off" />
+        <select id="searchScope" aria-label="Buscar en">
+          <option value="all">Todo</option>
+          <option value="anime">Anime</option>
+          <option value="manga">Manga</option>
+          <option value="manhwa">Manhwa</option>
+          <option value="novelas">Novela ligera</option>
+        </select>
+        <button id="searchBtn" class="search-btn">Buscar</button>
+      </div>
+      <div class="search-meta"><span class="live-dot"></span> Catálogo conectado a fuentes públicas <span class="meta-divider">·</span> Región: <strong>Ecuador</strong></div>
+    </section>
+
+    <section id="view-inicio" class="view active-view">
+      <section class="hero" id="heroPanel">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> EXPLORA SIN LÍMITES</div>
+          <h1>Tu próxima<br><em>obsesión</em> empieza aquí.</h1>
+          <p>Un punto de encuentro para descubrir anime, manga, manhwa y novelas ligeras. Explora novedades, sigue tus historias y encuentra dónde disfrutarlas legalmente.</p>
+          <div class="hero-actions">
+            <button class="primary-btn" data-go="anime">Explorar catálogo <span>↗</span></button>
+            <button class="ghost-btn" data-go="donde">Dónde ver y leer</button>
+          </div>
+          <div class="hero-proof"><span>ANIME</span><b>·</b><span>MANGA</span><b>·</b><span>MANHWA</span><b>·</b><span>LIGHT NOVELS</span></div>
+        </div>
+        <div class="hero-art" id="heroArt">
+          <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+          <div class="hero-art-label"><span class="live-dot"></span> DESCUBRIMIENTO EN TIEMPO REAL</div>
+          <div class="hero-art-shape"><span>アニメ</span><strong>∞</strong></div>
+          <div class="hero-card-float float-top">NUEVAS HISTORIAS<br><b>CADA SEMANA</b></div>
+          <div class="hero-card-float float-bottom">TU LISTA<br><b>TU UNIVERSO</b></div>
+        </div>
+      </section>
+
+      <section class="stat-row" aria-label="Secciones del catálogo">
+        <div class="stat-item"><span class="stat-icon">◈</span><div><strong>Anime</strong><small>Series, películas y OVA</small></div></div>
+        <div class="stat-item"><span class="stat-icon pink">▤</span><div><strong>Manga & Manhwa</strong><small>Historias por capítulos</small></div></div>
+        <div class="stat-item"><span class="stat-icon yellow">▧</span><div><strong>Novelas ligeras</strong><small>Ediciones y volúmenes</small></div></div>
+        <div class="stat-item"><span class="stat-icon green">◎</span><div><strong>Guía legal</strong><small>Ver, leer y comprar</small></div></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading"><div><div class="eyebrow">PARA EMPEZAR</div><h2>Populares para descubrir</h2><p>Historias populares para descubrir algo nuevo.</p></div><button class="text-link" data-go="anime">Ver catálogo completo <span>→</span></button></div>
+        <div id="recommendedGrid" class="poster-grid"><div class="loading-state">Cargando recomendaciones<span class="loader"></span></div></div>
+      </section>
+
+      <section class="content-section soft-section">
+        <div class="section-heading"><div><div class="eyebrow">EN PAPEL Y EN PANTALLA</div><h2>Universos para leer</h2><p>Descubre manga, manhwa y novelas desde sus fichas bibliográficas.</p></div><button class="text-link" data-go="manga">Explorar lecturas <span>→</span></button></div>
+        <div id="readingGrid" class="poster-grid"><div class="loading-state">Cargando catálogo<span class="loader"></span></div></div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading"><div><div class="eyebrow">AL DÍA</div><h2>Últimos episodios registrados</h2><p>Fechas y episodios según la información disponible en el catálogo.</p></div><button class="text-link" data-go="estrenos">Ver novedades <span>→</span></button></div>
+        <div id="episodeList" class="episode-list"><div class="loading-state">Consultando episodios<span class="loader"></span></div></div>
+      </section>
+
+      <section class="discovery-banner">
+        <div><div class="eyebrow">TU ESTANTERÍA, TU ELECCIÓN</div><h2>¿Prefieres coleccionar<br>o leer en digital?</h2><p>Busca ediciones impresas, eBooks y plataformas oficiales desde una sola página.</p></div>
+        <button class="primary-btn" data-go="donde">Encuentra dónde leer <span>↗</span></button>
+        <div class="banner-symbol">読</div>
+      </section>
+    </section>
+
+    <section id="view-catalogo" class="view">
+      <div class="page-intro">
+        <div><div class="eyebrow" id="catalogEyebrow">BIBLIOTECA OTAKUVERSE</div><h1 id="catalogTitle">Explora el catálogo</h1><p id="catalogSubtitle">Encuentra tu próxima historia favorita.</p></div>
+        <div class="catalog-tools"><select id="sortSelect" aria-label="Ordenar resultados"><option value="-userCount">Más populares</option><option value="-averageRating">Mejor puntuados</option><option value="-startDate">Más recientes</option></select><span id="resultCount" class="result-count">— resultados</span></div>
+      </div>
+      <div class="filter-bar"><div class="filter-label">Explorar por</div><div class="filter-pills"><button class="filter-pill selected" data-genre="all">Todo</button><button class="filter-pill" data-genre="Action">Acción</button><button class="filter-pill" data-genre="Adventure">Aventura</button><button class="filter-pill" data-genre="Comedy">Comedia</button><button class="filter-pill" data-genre="Drama">Drama</button><button class="filter-pill" data-genre="Fantasy">Fantasía</button><button class="filter-pill" data-genre="Romance">Romance</button><button class="filter-pill" data-genre="Sci-Fi">Ciencia ficción</button></div></div>
+      <div id="catalogGrid" class="poster-grid catalog-grid"><div class="loading-state">Preparando biblioteca<span class="loader"></span></div></div>
+      <div class="pagination-row"><button id="loadMoreBtn" class="outline-btn">Cargar más resultados <span>↓</span></button></div>
+      <p class="source-note">Manga y manhwa se consultan por separado según el subtipo registrado en Kitsu; las novelas ligeras se buscan por título en Open Library. La cobertura depende de los metadatos disponibles en cada fuente.</p>
+    </section>
+
+    <section id="view-estrenos" class="view">
+      <div class="page-intro"><div><div class="eyebrow">CALENDARIO Y NOVEDADES</div><h1>Estrenos y lanzamientos</h1><p>Fechas de estreno y episodios recientes reportados por las fuentes consultadas.</p></div><div class="release-stamp"><span>ACTUALIZACIÓN</span><strong>EN VIVO*</strong></div></div>
+      <div class="release-tabs"><button class="release-tab selected" data-release="anime">Nuevos animes</button><button class="release-tab" data-release="episodios">Episodios</button><button class="release-tab" data-release="manga">Nuevas publicaciones</button></div>
+      <div id="releaseGrid" class="poster-grid catalog-grid"><div class="loading-state">Buscando novedades<span class="loader"></span></div></div>
+      <p class="source-note">*La actualización depende de los tiempos de publicación de cada base de datos. No es un calendario oficial de emisión ni garantiza disponibilidad en Ecuador.</p>
+    </section>
+
+    <section id="view-donde" class="view">
+      <div class="page-intro"><div><div class="eyebrow">GUÍA DE DISPONIBILIDAD</div><h1>Dónde ver y dónde leer</h1><p>Accede a servicios oficiales y busca ediciones físicas o digitales de tus series.</p></div></div>
+      <div class="availability-search"><div class="availability-search-icon">⌕</div><input id="availabilityTitle" type="search" placeholder="Escribe el título que quieres encontrar..." /><button id="availabilitySearchBtn" class="primary-btn">Buscar título <span>↗</span></button></div>
+      <div class="availability-columns">
+        <div class="availability-column"><div class="availability-heading"><span class="availability-icon purple">▶</span><div><h2>Ver anime</h2><p>Busca dónde se transmite legalmente en tu región.</p></div></div><div class="provider-card"><div class="provider-logo crunchy">CR</div><div class="provider-info"><strong>Crunchyroll</strong><small>Anime, simulcasts y temporadas seleccionadas.</small></div><a href="https://www.crunchyroll.com/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo justwatch">JW</div><div class="provider-info"><strong>JustWatch Ecuador</strong><small>Compara servicios de streaming disponibles en Ecuador.</small></div><a href="https://www.justwatch.com/ec" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo netflix">N</div><div class="provider-info"><strong>Netflix</strong><small>Catálogo y disponibilidad según país.</small></div><a href="https://www.netflix.com/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo prime">▶</div><div class="provider-info"><strong>Prime Video</strong><small>Series y películas disponibles por región.</small></div><a href="https://www.primevideo.com/" target="_blank" rel="noopener">Abrir ↗</a></div></div>
+        <div class="availability-column"><div class="availability-heading"><span class="availability-icon pink">▤</span><div><h2>Leer manga y manhwa</h2><p>Plataformas editoriales y servicios digitales.</p></div></div><div class="provider-card"><div class="provider-logo mangaplus">M+</div><div class="provider-info"><strong>MANGA Plus by SHUEISHA</strong><small>Capítulos oficiales de títulos de Shueisha; el acceso varía por obra y región.</small></div><a href="https://mangaplus.shueisha.co.jp/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo viz">VIZ</div><div class="provider-info"><strong>VIZ / Shonen Jump</strong><small>Catálogo editorial y capítulos digitales según territorio.</small></div><a href="https://www.viz.com/shonenjump" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo webtoon">W</div><div class="provider-info"><strong>WEBTOON</strong><small>Webcomics y manhwa de publicación digital.</small></div><a href="https://www.webtoons.com/en/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo tapas">T</div><div class="provider-info"><strong>Tapas</strong><small>Cómics y novelas digitales de distintos creadores.</small></div><a href="https://tapas.io/" target="_blank" rel="noopener">Abrir ↗</a></div></div>
+        <div class="availability-column"><div class="availability-heading"><span class="availability-icon yellow">▧</span><div><h2>Novelas y libros</h2><p>eBooks, novelas ligeras y ediciones impresas.</p></div></div><div class="provider-card"><div class="provider-logo bookwalker">BW</div><div class="provider-info"><strong>BOOK☆WALKER</strong><small>Tienda digital oficial de manga y novelas ligeras.</small></div><a href="https://global.bookwalker.jp/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo googlebooks">G</div><div class="provider-info"><strong>Google Books</strong><small>Consulta ediciones, ISBN, editoriales y enlaces de compra.</small></div><a href="https://books.google.com/" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo amazon">a</div><div class="provider-info"><strong>Amazon Libros</strong><small>Búsqueda de tomos impresos y Kindle; revisa envío a Ecuador.</small></div><a href="https://www.amazon.com/books-used-books-textbooks/b/?node=283155" target="_blank" rel="noopener">Abrir ↗</a></div><div class="provider-card"><div class="provider-logo worldcat">Wc</div><div class="provider-info"><strong>WorldCat</strong><small>Busca bibliotecas y ejemplares físicos cerca de tu zona.</small></div><a href="https://search.worldcat.org/" target="_blank" rel="noopener">Abrir ↗</a></div></div>
+      </div>
+      <section class="local-stores">
+        <div class="section-heading"><div><div class="eyebrow">PUNTOS DE VENTA FÍSICOS</div><h2>Librerías y tiendas en Ecuador</h2><p>Opciones para consultar tomos impresos, cómics y manga en persona.</p></div></div>
+        <div class="local-store-grid">
+          <article class="local-store-card"><span class="store-tag">QUITO · QUICENTRO SUR</span><h3>Panda Mangas Ecuador</h3><p>Manga, cómics y cultura otaku. Sucursal referenciada en Av. Morán Valverde y Av. Quitumbe Ñan. Confirma existencias antes de ir.</p><a href="https://www.quicentrosur.com/locales/panda-mangas-ecuador/" target="_blank" rel="noopener">Ver tienda y ubicación ↗</a></article>
+          <article class="local-store-card"><span class="store-tag">QUITO · VALLE DE LOS CHILLOS</span><h3>Panda Mangas · Plaza Doral</h3><p>Otra sucursal referenciada en Av. General Enríquez e Isla Santiago. Consulta su catálogo de manga original y coleccionables.</p><a href="https://pandamangasecuador.com/" target="_blank" rel="noopener">Ver tienda online ↗</a></article>
+          <article class="local-store-card"><span class="store-tag">QUITO · CUMBAYÁ</span><h3>Lobolunar</h3><p>Librería con manga, cómic y servicio de importación bajo pedido; publica locales en El Bosque, Cumbayá y CCI.</p><a href="https://www.lobolunar.com/" target="_blank" rel="noopener">Ver catálogo y locales ↗</a></article>
+          <article class="local-store-card"><span class="store-tag">QUITO · PINAR BAJO</span><h3>Livraria EC</h3><p>Librería temática con categorías de manga y cómics. Ubicación referenciada en el sector Miguel Bedoya.</p><a href="https://www.livraria-ec.com/" target="_blank" rel="noopener">Visitar librería ↗</a></article>
+          <article class="local-store-card"><span class="store-tag">QUITO · SAN BARTOLO</span><h3>TAMA Shop</h3><p>Tienda de cómics y manga en el sur de Quito. Consulta la disponibilidad y los horarios antes de desplazarte.</p><a href="https://www.google.com/maps/search/?api=1&query=TAMA+Shop%2C+San+Bartolo%2C+Quito%2C+Ecuador" target="_blank" rel="noopener">Consultar ubicación ↗</a></article>
+        </div>
+        <p class="source-note">Los comercios se incluyen como puntos de consulta, no como inventario confirmado. Verifica existencias, edición, idioma y horario directamente con cada tienda.</p>
+      </section>
+      <div id="availabilityResults" class="availability-results hidden"><div class="section-heading"><div><div class="eyebrow">BÚSQUEDA DE EDICIONES</div><h2 id="availabilityResultTitle">Resultados</h2><p>Metadatos bibliográficos y posibles enlaces de compra.</p></div></div><div id="booksGrid" class="book-grid"></div></div>
+      <div class="legal-note"><span>ⓘ</span><div><strong>La disponibilidad cambia según el país.</strong><p>Una ficha de catálogo no garantiza que el título esté licenciado en Ecuador, que todos sus capítulos sean gratuitos o que exista una edición impresa en stock. Verifica el idioma, ISBN, editorial, formato y condiciones directamente en el proveedor.</p></div></div>
+    </section>
+
+    <section id="view-favoritos" class="view">
+      <div class="page-intro"><div><div class="eyebrow">TU COLECCIÓN PERSONAL</div><h1>Mis favoritos</h1><p>Guarda títulos que quieras ver o leer después en este dispositivo.</p></div></div>
+      <div id="favoritesGrid" class="poster-grid catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark">O</span><span>OTAKU<span class="brand-accent">VERSE</span></span></a><p>Un universo de historias, reunido en un solo lugar.</p><div class="footer-links"><button data-go="anime">Anime</button><button data-go="manga">Manga</button><button data-go="donde">Dónde ver / leer</button></div></div><div class="footer-bottom"><span>© 2026 OTAKUVERSE · Proyecto independiente de descubrimiento.</span><span>Los derechos de las obras pertenecen a sus respectivos titulares.</span></div><div class="credits">Metadatos: Kitsu API y Open Library · Ediciones: Google Books API · Enlaces externos: proveedores oficiales. OTAKUVERSE no aloja ni distribuye episodios, capítulos o libros.</div></footer>
+
+  <div id="detailModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-backdrop" id="modalBackdrop"></div><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><div id="modalContent"></div></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
