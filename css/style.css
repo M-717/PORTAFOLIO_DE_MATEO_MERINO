@@ -18,6 +18,30 @@ body {
     color: #1C1C1C;
 }
 
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    z-index: 100;
+    background: #ffffff;
+    color: #1769AA;
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #F3C969;
+    outline-offset: 3px;
+}
+
 /* ---------- TEXTO (Módulo 3) ---------- */
 
 h1 {

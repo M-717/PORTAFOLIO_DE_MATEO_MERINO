@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio académico de Mateo Merino, estudiante de Desarrollo de Software.">
 
     <title>Portafolio de estudiante</title>
 
@@ -12,6 +13,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 
     <!-- ENCABEZADO -->
     <header id="inicio">
@@ -47,7 +49,7 @@
     <div id="contenedor">
 
         <!-- CONTENIDO PRINCIPAL -->
-        <main>
+        <main id="contenido-principal">
 
             <!-- INICIO -->
             <section>
@@ -137,13 +139,11 @@
                 <h3>Resumen</h3>
 
                 <table>
+                    <caption>Resumen de áreas de conocimiento</caption>
                     <tr>
-                        <th colspan="3">Áreas de conocimiento</th>
-                    </tr>
-                    <tr>
-                        <th>Área</th>
-                        <th>Tecnología</th>
-                        <th>Estado</th>
+                        <th scope="col">Área</th>
+                        <th scope="col">Tecnología</th>
+                        <th scope="col">Estado</th>
                     </tr>
                     <tr>
                         <td>Programación</td>
@@ -330,13 +330,13 @@
               enctype="text/plain">
 
             <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
 
             <label for="correo">Correo electrónico</label>
-            <input type="email" id="correo" name="correo" placeholder="Email">
+            <input type="email" id="correo" name="correo" placeholder="Email" autocomplete="email" required>
 
             <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
 
             <button type="submit">Enviar mensaje</button>
 
