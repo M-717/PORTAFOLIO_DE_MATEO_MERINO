@@ -1,76 +1,123 @@
+/* ==========================================================
+   PORTAFOLIO - Estilos
+   Se aplican los temas vistos en los módulos 2, 3 y 4 del
+   curso de Azul School y en los Proyectos 1 y 2.
+   ========================================================== */
 
-/* ESTILOS GENERALES */
+/* ---------- REINICIO GENERAL (Proyectos 1 y 2) ---------- */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, sans-serif;           /* Módulo 3: texto */
+    box-sizing: border-box;                   /* el ancho incluye relleno y borde (Proyecto Final) */
+}
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
+    background: #EDEDED;                      /* Módulo 3: colores (hexadecimal) */
+    color: #1C1C1C;
 }
 
-html {
-    scroll-behavior: smooth;
+/* ---------- TEXTO (Módulo 3) ---------- */
+
+h1 {
+    font-size: 2.5rem;                        /* unidades rem (Proyecto 1) */
+    letter-spacing: 2px;
 }
 
-main,
-section,
-footer {
-    scroll-margin-top: 20px;
+h2 {
+    font-size: 1.6rem;
+    border-bottom: solid 2px #3CCD8E;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
 }
 
-.skip-link {
-    position: absolute;
-    left: 12px;
-    top: -100px;
-    z-index: 100;
-    background: white;
-    color: #111111;
-    padding: 10px 14px;
-    border: 2px solid #111111;
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
 }
 
-.skip-link:focus {
-    top: 12px;
+p {
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
-/* ENCABEZADO */
+#sobre-mi > p {                               /* selector hijo (>) */
+    text-indent: 20px;
+}
+
+ul {
+    padding-left: 22px;
+    margin-bottom: 12px;
+}
+
+/* ---------- ENCABEZADO ---------- */
 
 header {
-    background: #E8E4E4;
+    /* Módulo 3: gradiente lineal con color hsl */
+    background-image: linear-gradient(45deg, hsl(210, 70%, 28%), hsl(160, 60%, 35%));
+    color: white;
     text-align: center;
-    padding: 25px;
+    padding: 40px 25px;
 }
 
-/* NAVEGACION */
+header h1 {
+    text-shadow: #0d2a45 2px 2px 3px;         /* Módulo 3: sombra de texto */
+    animation: aparecer 1s;                   /* Módulo 3: animación */
+}
+
+header p {
+    margin-bottom: 0px;
+}
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+/* ---------- NAVEGACION (flexbox, Proyecto 2) ---------- */
 
 nav {
     background: #333333;
-    padding: 15px;
     display: flex;
     flex-wrap: wrap;
-    gap: 10px 15px;
+    justify-content: center;
+    gap: 5px 10px;
+    padding: 12px;
 }
 
-nav a {
+nav > a {
+    display: inline-block;                    /* Módulo 4: cajas en línea */
     color: white;
     text-decoration: none;
-    padding: 4px 2px;
-    touch-action: manipulation;
+    padding: 6px 14px;
+    border-radius: 4px;                       /* Módulo 3: bordes redondeados */
+    transition: background .3s;               /* Módulo 3: transición */
 }
 
-/* EFECTO AL PASAR EL CURSOR */
-
-nav a:hover {
+nav > a:hover {
+    background: rgba(255, 255, 255, 0.25);    /* Módulo 3: color rgba */
     color: #3CCD8E;
 }
 
-a:focus-visible,
-summary:focus-visible {
-    outline: 3px solid #1759b8;
-    outline-offset: 3px;
+/* ---------- CONTENEDOR PRINCIPAL (Proyecto 2) ---------- */
+
+#contenedor {
+    max-width: 1100px;
+    margin: 25px auto;
+    display: flex;
 }
 
-/* CONTENIDO PRINCIPAL */
-
 main {
+    background: #ffffff;
+    flex-grow: 1;
+    min-width: 0px;                           /* permite que se reduzca en pantallas pequeñas */
     padding: 20px;
 }
 
@@ -79,92 +126,56 @@ section {
     margin-bottom: 15px;
 }
 
-/* PROYECTOS */
-
-article {
-    background: #F1F1F1;
-    padding: 15px;
-    margin-bottom: 15px;
+hr {
+    border: 0px;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #3CCD8E, transparent);
 }
-
-/* TEXTO PERSONALIZADO */
-
-.tecnologia {
-    color: blue;
-    font-weight: bold;
-}
-
-/* ENLACES GENERALES */
 
 a {
     color: #1769AA;
+    transition: color .3s;
 }
 
 a:hover {
     color: #3CCD8E;
 }
 
-/* INFORMACION COMPLEMENTARIA */
+/* ---------- TEXTO PERSONALIZADO ---------- */
 
-aside {
-    background: #E8E4E4;
-    padding: 20px;
-}
-
-/* PIE DE PAGINA */
-
-footer {
-    background: #222222;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-footer a {
-    color: #3CCD8E;
-}
-
-/* IMAGENES Y LISTAS */
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-article a img {
-    width: 60px;
-    height: 60px;
-    display: block;
-}
-
-aside figure a img {
-    width: 200px;
-    height: auto;
-}
-
-aside figure {
-    margin: 15px 0 0;
-}
-
-aside figcaption {
-    font-size: 0.9em;
-}
-
-/* CONTENIDO DESPLEGABLE */
-
-details {
-    margin-bottom: 10px;
-}
-
-summary {
+.tecnologia {
+    display: inline-block;
+    color: rgb(23, 105, 170);                 /* Módulo 3: color rgb */
+    background: rgba(60, 205, 142, 0.2);
     font-weight: bold;
-    cursor: pointer;
+    padding: 0px 8px;
+    border-radius: 10px;
 }
 
-/* CONTENIDO DESPLEGABLE */
+mark {
+    display: inline-block;
+    animation: latido 2s infinite;
+}
+
+@keyframes latido {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ---------- CONTENIDO DESPLEGABLE ---------- */
 
 details {
     background: #F1F1F1;
+    border: solid 1px #D7D7D7;
+    border-radius: 6px;
+    box-shadow: #CACACA 2px 2px 3px;          /* Módulo 3: sombra de caja */
     padding: 10px 15px;
     margin-bottom: 10px;
 }
@@ -174,28 +185,21 @@ summary {
     font-weight: bold;
 }
 
+summary:hover {
+    color: #1769AA;
+}
+
 details[open] summary {
     margin-bottom: 8px;
 }
 
-/* TABLAS */
+/* ---------- TABLA ---------- */
 
 table {
     width: 100%;
-    max-width: 650px;
+    max-width: 500px;
     border-collapse: collapse;
     margin-bottom: 15px;
-}
-
-.table-wrap {
-    width: 100%;
-    overflow-x: auto;
-}
-
-caption {
-    text-align: left;
-    font-weight: bold;
-    padding: 8px;
 }
 
 th {
@@ -205,27 +209,214 @@ th {
 
 th, td {
     border: solid 1px #828282;
-    padding: 8px;
+    padding: 6px;
+    font-size: 0.9rem;
+    hyphens: auto;                            /* separa las palabras con guion en pantallas pequeñas */
+    overflow-wrap: anywhere;
 }
 
-@media (max-width: 600px) {
-    nav {
-        flex-direction: column;
+tr:hover td {
+    background: rgba(60, 205, 142, 0.2);
+}
+
+/* ---------- PROYECTOS (Módulo 4: float, position, z-index) ---------- */
+
+article {
+    position: relative;                       /* referencia para la etiqueta */
+    overflow: auto;                           /* contiene la imagen flotante */
+    background: #F1F1F1;
+    border: solid 1px #D7D7D7;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: all .2s;
+}
+
+article:hover {
+    transform: scale(1.02);                   /* Módulo 3: transformación */
+    box-shadow: 0px 0px 5px 0px #777777;
+}
+
+article h3 {
+    padding-right: 130px;
+}
+
+article small {
+    position: absolute;                       /* Módulo 4: posicionamiento absoluto */
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    background: #3CB2C8;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 10px;
+}
+
+article img {
+    float: left;                              /* Módulo 4: cajas flotantes */
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+/* ---------- INFORMACION COMPLEMENTARIA ---------- */
+
+aside {
+    background: #E8E4E4;
+    width: 300px;
+    padding: 20px;
+}
+
+aside ul {
+    columns: 2;                               /* Módulo 4: columnas */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+aside figure {
+    margin-top: 15px;
+}
+
+aside figure img {
+    border-radius: 6px;
+    box-shadow: #929292 3px 3px 5px;
+    filter: opacity(.85);                     /* Módulo 3: filtros */
+    transition: all .4s;
+}
+
+aside figure img:hover {
+    filter: opacity(1);
+    transform: scale(1.05);
+}
+
+aside figcaption {
+    font-size: 0.9em;
+    margin-top: 6px;
+}
+
+/* ---------- PIE DE PAGINA Y FORMULARIO ---------- */
+
+footer {
+    background: #222222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h2 {
+    border-bottom: none;
+}
+
+footer a {
+    color: #3CCD8E;
+}
+
+form {
+    max-width: 450px;
+    margin: 15px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 3px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px 11px;
+    border: solid 1px #5695E9;
+    border-radius: 4px;
+    color: #1C1C1C;
+}
+
+button {
+    background: #3CCD8E;
+    color: #222222;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    margin-top: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+button:hover {
+    background: #2FA974;
+}
+
+/* ==========================================================
+   DISEÑO ADAPTABLE (Proyecto Final, Módulo 5)
+   Media queries: tableta y celular
+   ========================================================== */
+
+/* ---------- TABLETA ---------- */
+
+@media (max-width: 768px) {
+
+    #contenedor {
+        flex-direction: column;               /* el aside pasa debajo del contenido */
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    aside ul {
+        columns: 4;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+/* ---------- CELULAR ---------- */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+        letter-spacing: 1px;
+    }
+
+    nav > a {
+        padding: 6px 10px;
     }
 
     main {
-        padding: 12px;
+        padding: 10px;
     }
 
-    section,
-    article,
-    aside {
-        padding: 12px;
+    section {
+        padding: 8px;
     }
-}
 
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
+    article h3 {
+        padding-right: 0px;
+    }
+
+    article small {
+        position: static;                     /* la etiqueta deja de flotar sobre el título */
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    aside ul {
+        columns: 2;
+    }
+
+    th, td {
+        font-size: 0.85rem;
     }
 }
